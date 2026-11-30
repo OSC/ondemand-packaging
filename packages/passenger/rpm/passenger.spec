@@ -2,9 +2,9 @@
 %define pkg_name passenger
 %scl_package passenger
 %define passenger_version %{package_version}
-%define nginx_version 1.28.0
+%define nginx_version 1.30.8
 %define release_version %{package_release}
-%define ngix_release_version 2
+%define ngix_release_version 1
 
 %define runtime_version 4.2.0
 
