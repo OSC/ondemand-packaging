@@ -15,8 +15,8 @@ module OodPackaging
     'ondemand-runtime'        => '4.2.0-1',
     'scl-utils'               => '2.0.3',
     'passenger'               => {
-      '(ubuntu|debian)' => '6.1.2',
-      'default'         => '6.1.2-1'
+      '(ubuntu|debian)' => '6.1.3',
+      'default'         => '6.1.3-1'
     },
     'ondemand_exporter'       => '0.12.0',
     'ondemand-compute'        => {
